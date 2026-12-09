@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Néctar.IA — Sistemas & Soluções Digitais</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #0B0B10;
+      color: #F4F4F5;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .gold-glow {
+      box-shadow: 0 0 28px rgba(245, 158, 11, 0.14);
+    }
+  </style>
+</head>
+<body class="min-h-screen font-sans antialiased pb-24 selection:bg-amber-500 selection:text-zinc-950">
+
+  <!-- TOPO INSTITUCIONAL -->
+  <header class="sticky top-0 z-30 bg-[#0B0B10]/95 backdrop-blur border-b border-zinc-800/80 px-4 py-3">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="Logo Nectar.jpg" alt="Néctar.IA" class="h-11 w-auto rounded-lg object-contain" />
+        <div class="hidden sm:block border-l border-zinc-800 pl-3">
+          <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded-full">Portfólio Oficial</span>
+          <p class="text-[11px] text-zinc-400 mt-0.5">Sistemas & Soluções Digitais para Negócios</p>
+        </div>
+      </div>
+
+      <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Vi%20o%20portf%C3%B3lio%20da%20N%C3%A9ctar.IA%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank"
+         class="bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-black text-xs px-3.5 py-2 rounded-xl transition active:scale-95 shrink-0">
+        📲 WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 pt-8 space-y-10">
+
+    <!-- HERO SECTION -->
+    <section class="text-center space-y-4 max-w-2xl mx-auto">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-zinc-900 border border-zinc-800 px-3.5 py-1.5 rounded-full text-xs text-amber-300 font-semibold">
+        <span>⚡ Pagamento Único</span>
+        <span class="text-zinc-600">•</span>
+        <span>Sem Mensalidade</span>
+        <span class="text-zinc-600">•</span>
+        <span>30 Dias de Acompanhamento</span>
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
+        Sistemas rápidos no celular para <span class="text-amber-400">vender mais</span> e eliminar gargalos no WhatsApp.
+      </h1>
+
+      <p class="text-sm sm:text-base text-zinc-400 leading-relaxed">
+        Ferramentas leves, personalizadas com a sua logo e sem burocracia. Veja abaixo nossas soluções prontas, teste ao vivo no seu celular e confira os valores transparentes.
+      </p>
+    </section>
+
+    <!-- FILTRO DE CATEGORIAS -->
+    <section class="flex flex-wrap items-center justify-center gap-2">
+      <button onclick="filterSolutions('all')" id="btn-all" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500 text-zinc-950 transition">
+        Todas as Soluções
+      </button>
+      <button onclick="filterSolutions('automotivo')" id="btn-automotivo" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
+        🔧 Automotivo
+      </button>
+      <button onclick="filterSolutions('food')" id="btn-food" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
+        🍕 Alimentação & Delivery
+      </button>
+      <button onclick="filterSolutions('produtividade')" id="btn-produtividade" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
+        ⏱️ Produtividade
+      </button>
+      <button onclick="filterSolutions('servicos')" id="btn-servicos" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
+        🛠️ Serviços & Comércio
+      </button>
+    </section>
+
+    <!-- GRADE DE SOLUÇÕES -->
+    <section id="solutionsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+      <!-- 1. AUTOCHECK PRO -->
+      <article data-category="automotivo" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 gold-glow transition">
+        <div class="space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-2xl">
+                🔧
+              </div>
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400">Oficinas & Centros Automotivos</span>
+                <h2 class="text-lg font-black text-white">AutoCheck Pro</h2>
+              </div>
+            </div>
+            <span class="text-[10px] font-black uppercase bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-full">
+              Teste 5 Dias
+            </span>
+          </div>
+
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Checklist digital de inspeção veicular com foto das peças gastas e link de aprovação em 1 clique no WhatsApp do cliente. Acaba com a desconfiança e multiplica a aprovação de orçamentos extras.
+          </p>
+
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>✓ Vistoria rápida por cores (OK, Atenção, Urgente) + fotos</li>
+            <li>✓ Múltiplas peças por item + condições Pix e Cartão</li>
+            <li>✓ Logo, cores e WhatsApp da sua oficina</li>
+            <li>✓ 30 dias de acompanhamento (Seg. a Sáb.)</li>
+          </ul>
+
+          <!-- PREÇOS TRANSPARENTES -->
+          <div class="bg-zinc-950/90 border border-zinc-800/90 rounded-2xl p-3.5 space-y-2">
+            <div class="flex items-center justify-between border-b border-zinc-800/80 pb-2">
+              <div>
+                <span class="block text-xs font-extrabold text-white">Plano Essencial (Balcão)</span>
+                <span class="text-[10px] text-zinc-400">1 Nível de acesso (PIN geral)</span>
+              </div>
+              <div class="text-right">
+                <span class="text-base font-black text-white">R$ 490</span>
+                <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-0.5">
+              <div>
+                <span class="block text-xs font-extrabold text-amber-400">Plano Completo (Gestão)</span>
+                <span class="text-[10px] text-zinc-400">3 Níveis + Produtividade + Financeiro</span>
+              </div>
+              <div class="text-right">
+                <span class="text-base font-black text-amber-400">R$ 790</span>
+                <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+              </div>
+            </div>
+            <p class="text-[10px] text-zinc-500 pt-1">* Redes com filiais: 50% de desconto por loja adicional (R$ 245 / R$ 395).</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <a href="https://autocheck-pro.vercel.app" target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-xs text-center border border-zinc-700 transition">
+            👁️ Ver Demo ao Vivo
+          </a>
+          <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Vi%20o%20AutoCheck%20Pro%20no%20portf%C3%B3lio%20da%20N%C3%A9ctar.IA%20e%20quero%20implantar%20na%20minha%20oficina." target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-xs text-center transition">
+            Quero Contratar
+          </a>
+        </div>
+      </article>
+
+      <!-- 2. PIZZACHECK -->
+      <article data-category="food" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 gold-glow transition">
+        <div class="space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-2xl">
+                🍕
+              </div>
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400">Pizzarias & Lanchonetes</span>
+                <h2 class="text-lg font-black text-white">PizzaCheck</h2>
+              </div>
+            </div>
+            <span class="text-[10px] font-black uppercase bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-full">
+              Teste 5 Dias
+            </span>
+          </div>
+
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Venda direto no WhatsApp sem pagar 12% a 27% de taxa em apps. O próprio cliente monta a pizza meia-a-meia sem áudio confuso, soma o frete por bairro e envia a comanda pronta para o balcão.
+          </p>
+
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>✓ Montador Meia-a-Meia (maior sabor ou média) + bordas</li>
+            <li>✓ Cálculo automático de frete por bairro + Pix copiável</li>
+            <li>✓ Pausar sabor em falta em 1 toque pelo celular</li>
+            <li>✓ 30 dias de acompanhamento (Seg. a Sáb.)</li>
+          </ul>
+
+          <!-- PREÇOS TRANSPARENTES -->
+          <div class="bg-zinc-950/90 border border-zinc-800/90 rounded-2xl p-3.5 space-y-2">
+            <div class="flex items-center justify-between border-b border-zinc-800/80 pb-2">
+              <div>
+                <span class="block text-xs font-extrabold text-white">Plano Essencial</span>
+                <span class="text-[10px] text-zinc-400">Montador Meia-a-Meia + Frete + Zap</span>
+              </div>
+              <div class="text-right">
+                <span class="text-base font-black text-white">R$ 490</span>
+                <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-0.5">
+              <div>
+                <span class="block text-xs font-extrabold text-amber-400">Plano Completo</span>
+                <span class="text-[10px] text-zinc-400">+ Cadastro, Rota e Taxas de Motoboys</span>
+              </div>
+              <div class="text-right">
+                <span class="text-base font-black text-amber-400">R$ 790</span>
+                <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+              </div>
+            </div>
+            <p class="text-[10px] text-zinc-500 pt-1">* Redes com filiais: 50% de desconto por unidade adicional (R$ 245 / R$ 395).</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <a href="https://pizzacheck.vercel.app" target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-xs text-center border border-zinc-700 transition">
+            👁️ Ver Demo ao Vivo
+          </a>
+          <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Vi%20o%20PizzaCheck%20no%20portf%C3%B3lio%20da%20N%C3%A9ctar.IA%20e%20quero%20testar%20na%20minha%20pizzaria." target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-xs text-center transition">
+            Quero Testar
+          </a>
+        </div>
+      </article>
+
+      <!-- 3. MISSÃO 15 MINUTOS -->
+      <article data-category="produtividade" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 transition">
+        <div class="space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-2xl">
+                ⏱️
+              </div>
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400">Foco, Rotina & Estudos</span>
+                <h2 class="text-lg font-black text-white">Missão 15 Minutos</h2>
+              </div>
+            </div>
+            <span class="text-[10px] font-bold uppercase bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-full">
+              Online
+            </span>
+          </div>
+
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Aplicativo de ação rápida e constância que transforma metas grandes em blocos práticos de 15 minutos, com acompanhamento visual de progresso e gamificação para vencer a procrastinação.
+          </p>
+
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>✓ Quebra de tarefas complexas em micro-missões de 15 min</li>
+            <li>✓ Painel visual de constância, metas diárias e conquistas</li>
+            <li>✓ Acesso imediato direto pelo navegador no celular ou PC</li>
+          </ul>
+
+          <div class="bg-zinc-950/90 border border-zinc-800/90 rounded-2xl p-3.5 flex items-center justify-between">
+            <div>
+              <span class="block text-xs font-extrabold text-white">Acesso & Versões</span>
+              <span class="text-[10px] text-zinc-400">Teste direto no link ou solicite versão personalizada</span>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-black text-amber-400">Acesso Web</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <a href="https://quinze-minutos-aprova.lovable.app/" target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-xs text-center border border-zinc-700 transition">
+            👁️ Acessar App
+          </a>
+          <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Vi%20o%20Miss%C3%A3o%2015%20Minutos%20no%20portf%C3%B3lio%20da%20N%C3%A9ctar.IA%20e%20quero%20saber%20mais." target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-xs text-center transition">
+            Falar no Zap
+          </a>
+        </div>
+      </article>
+
+      <!-- 4. SOLUÇÕES POR NICHO -->
+      <article data-category="servicos" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 transition">
+        <div class="space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-2xl">
+                🛠️
+              </div>
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400">Prestadores & Comércio Local</span>
+                <h2 class="text-lg font-black text-white">Sistemas Sob Medida</h2>
+              </div>
+            </div>
+            <span class="text-[10px] font-bold uppercase bg-amber-500/15 text-amber-300 px-2.5 py-1 rounded-full">
+              48h Entrega
+            </span>
+          </div>
+
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Desenvolvemos ferramentas rápidas no WhatsApp adaptadas para o seu ramo de atuação, eliminando orçamentos no papel e aumentando o retorno de clientes:
+          </p>
+
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>❄️ <strong class="text-zinc-200">ClimaCheck:</strong> Laudo fotográfico e lembrete de limpeza (Ar-condicionado)</li>
+            <li>📐 <strong class="text-zinc-200">OrçaFácil:</strong> Proposta visual instantânea (Vidraçarias e Marcenarias)</li>
+            <li>🐾 <strong class="text-zinc-200">PetStatus:</strong> Cartão check-in/out com foto no Zap (Banho & Tosa)</li>
+            <li>🧱 <strong class="text-zinc-200">Cotação Obra:</strong> Lista rápida de materiais no Zap (Depósitos)</li>
+          </ul>
+
+          <div class="bg-zinc-950/90 border border-zinc-800/90 rounded-2xl p-3.5 flex items-center justify-between">
+            <div>
+              <span class="block text-xs font-extrabold text-white">Implantação Personalizada</span>
+              <span class="text-[10px] text-zinc-400">Com sua logo, cores e 30 dias de suporte</span>
+            </div>
+            <div class="text-right">
+              <span class="text-base font-black text-amber-400">R$ 390 a R$ 790</span>
+              <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 pt-1">
+          <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20sistema%20sob%20medida%20da%20N%C3%A9ctar.IA%20para%20o%20meu%20neg%C3%B3cio." target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-xs text-center transition">
+            Solicitar Projeto para Meu Negócio
+          </a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ADICIONAL OPCIONAL: KIT MARCA EXPRESS / COMPLETO -->
+    <section class="bg-gradient-to-r from-[#161824] to-[#12131C] border border-amber-500/30 rounded-3xl p-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <span class="text-[11px] font-black uppercase tracking-wider text-amber-400">Adicional Opcional na Contratação</span>
+          <h3 class="text-lg font-black text-white">Sua empresa ainda não tem identidade visual profissional?</h3>
+        </div>
+        <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full self-start">
+          Desconto junto com qualquer sistema
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div>
+            <span class="block text-xs font-extrabold text-white">🎨 Kit Marca Express</span>
+            <span class="text-[11px] text-zinc-400">Logo oficial + Avatar WhatsApp/Instagram + Paleta de cores</span>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="block text-sm font-black text-amber-400">+ R$ 190</span>
+            <span class="text-[10px] text-zinc-500 line-through">Avulso: R$ 290</span>
+          </div>
+        </div>
+
+        <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div>
+            <span class="block text-xs font-extrabold text-white">🏆 Kit Marca Completo</span>
+            <span class="text-[11px] text-zinc-400">Logo + Avatar + Capa + 3 artes prontas + Arquivos alta resolução</span>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="block text-sm font-black text-amber-400">+ R$ 350</span>
+            <span class="text-[10px] text-zinc-500 line-through">Avulso: R$ 490</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTIAS & COMO FUNCIONA -->
+    <section class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+      <div class="bg-zinc-900/70 border border-zinc-800 rounded-2xl p-4 space-y-1">
+        <span class="text-xl">💳</span>
+        <h4 class="text-xs font-extrabold text-white">Sem Mensalidade Fixa</h4>
+        <p class="text-[11px] text-zinc-400">Você paga apenas a implantação única (50% de sinal e 50% na entrega).</p>
+      </div>
+      <div class="bg-zinc-900/70 border border-zinc-800 rounded-2xl p-4 space-y-1">
+        <span class="text-xl">⚡</span>
+        <h4 class="text-xs font-extrabold text-white">Entrega em até 48h</h4>
+        <p class="text-[11px] text-zinc-400">Configurado com a logo, cores, preços e WhatsApp da sua loja.</p>
+      </div>
+      <div class="bg-zinc-900/70 border border-zinc-800 rounded-2xl p-4 space-y-1">
+        <span class="text-xl">🤝</span>
+        <h4 class="text-xs font-extrabold text-white">30 Dias de Acompanhamento</h4>
+        <p class="text-[11px] text-zinc-400">Atendimento direto de segunda a sábado em horário comercial.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="max-w-4xl mx-auto px-4 mt-12 pt-6 border-t border-zinc-800/80 text-center space-y-2">
+    <p class="text-xs font-bold text-zinc-300">Néctar.IA — Sistemas & Soluções Digitais</p>
+    <p class="text-[11px] text-zinc-500">São Luís - MA • Atendimento Comercial: (98) 9-9150-5177</p>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Vi%20as%20solu%C3%A7%C3%B5es%20da%20N%C3%A9ctar.IA%20e%20gostaria%20de%20conversar." target="_blank"
+     class="fixed bottom-4 right-4 z-30 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-black text-xs px-4 py-3 rounded-full shadow-xl shadow-emerald-500/25 flex items-center gap-2 transition active:scale-95">
+    <span>💬 Falar com a Néctar.IA</span>
+  </a>
+
+  <script>
+    function filterSolutions(category) {
+      const cards = document.querySelectorAll('.solution-card');
+      const buttons = document.querySelectorAll('.filter-btn');
+
+      buttons.forEach(btn => {
+        btn.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition';
+      });
+
+      const activeBtn = document.getElementById('btn-' + category);
+      if (activeBtn) {
+        activeBtn.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500 text-zinc-950 transition';
+      }
+
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -19,13 +19,16 @@
 <body class="min-h-screen font-sans antialiased pb-24 selection:bg-amber-500 selection:text-zinc-950">
 
   <!-- TOPO INSTITUCIONAL -->
-  <header class="sticky top-0 z-30 bg-[#0B0B10]/95 backdrop-blur border-b border-zinc-800/80 px-4 py-3">
+  <header class="sticky top-0 z-30 bg-[#0B0B10]/95 backdrop-blur border-b border-zinc-800/80 px-4 py-3.5">
     <div class="max-w-4xl mx-auto flex items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <img src="Logo Nectar.jpg" alt="Néctar.IA" class="h-11 w-auto rounded-lg object-contain" />
-        <div class="hidden sm:block border-l border-zinc-800 pl-3">
-          <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded-full">Portfólio Oficial</span>
-          <p class="text-[11px] text-zinc-400 mt-0.5">Sistemas & Soluções Digitais para Negócios</p>
+        <img src="Logo Nectar.jpg" alt="Néctar.IA" class="w-10 h-10 rounded-xl object-cover border border-amber-500/30 shrink-0" />
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-black text-lg tracking-tight text-white">Néctar<span class="text-amber-400">.IA</span></span>
+            <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded-full">Portfólio Oficial</span>
+          </div>
+          <p class="text-[11px] text-zinc-400">Sistemas & Soluções Digitais para Negócios</p>
         </div>
       </div>
 
@@ -67,6 +70,9 @@
       </button>
       <button onclick="filterSolutions('food')" id="btn-food" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
         🍕 Alimentação & Delivery
+      </button>
+      <button onclick="filterSolutions('frota')" id="btn-frota" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
+        🚗 Locação & Frota
       </button>
       <button onclick="filterSolutions('produtividade')" id="btn-produtividade" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-zinc-900 text-zinc-300 border border-zinc-800 hover:border-zinc-700 transition">
         ⏱️ Produtividade
@@ -135,7 +141,7 @@
         </div>
 
         <div class="grid grid-cols-2 gap-2.5 pt-1">
-          <a href="https://autocheck-pro-eta.vercel.app" target="_blank"
+          <a href="https://autocheck-pro.vercel.app" target="_blank"
              class="py-2.5 px-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-xs text-center border border-zinc-700 transition">
             👁️ Ver Demo ao Vivo
           </a>
@@ -213,7 +219,70 @@
         </div>
       </article>
 
-      <!-- 3. MISSÃO 15 MINUTOS -->
+      <!-- 3. FROTACHECK PRO -->
+      <article data-category="frota" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 gold-glow transition">
+        <div class="space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-2xl">
+                🚗
+              </div>
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400">Locadoras & Gestão de Frota</span>
+                <h2 class="text-lg font-black text-white">FrotaCheck Pro</h2>
+              </div>
+            </div>
+            <span class="text-[10px] font-black uppercase bg-amber-500/15 text-amber-300 border border-amber-500/30 px-2.5 py-1 rounded-full">
+              Frota & D-1
+            </span>
+          </div>
+
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Controle completo de locações, alertas D-1 no WhatsApp para renovação ou devolução, vistoria digital na retirada e calculadora automática de KM excedente e caução na volta.
+          </p>
+
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>✓ Lembrete D-1 no WhatsApp com Pix + renovação rápida</li>
+            <li>✓ Vistoria com fotos, combustível, checklist e acerto de caução</li>
+            <li>✓ Controle de KM, troca de óleo, revisões e consulta de condutor</li>
+            <li>✓ Fluxo de caixa, lucro por placa e backup CSV/JSON em 1 clique</li>
+          </ul>
+
+          <!-- PREÇOS TRANSPARENTES -->
+          <div class="bg-zinc-950/90 border border-zinc-800/90 rounded-2xl p-3.5 space-y-2">
+            <div class="flex items-center justify-between border-b border-zinc-800/80 pb-2">
+              <div>
+                <span class="block text-xs font-extrabold text-white">Plano Essencial (Pátio & Diárias)</span>
+                <span class="text-[10px] text-zinc-400">Até 15 veículos • Alerta D-1 + KM e Óleo</span>
+              </div>
+              <div class="text-right">
+                <span class="text-base font-black text-white">R$ 490</span>
+                <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-0.5">
+              <div>
+                <span class="block text-xs font-extrabold text-amber-400">Plano Completo (Gestão & Vistoria)</span>
+                <span class="text-[10px] text-zinc-400">Frota ilimitada + Vistoria, Caução e Caixa</span>
+              </div>
+              <div class="text-right">
+                <span class="text-base font-black text-amber-400">R$ 790</span>
+                <span class="block text-[9px] text-zinc-500">Pagamento único</span>
+              </div>
+            </div>
+            <p class="text-[10px] text-zinc-500 pt-1">* Redes/filiais: 50% de desconto por filial adicional (R$ 245 / R$ 395).</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 pt-1">
+          <a href="https://wa.me/5598991505177?text=Ol%C3%A1!%20Vi%20o%20FrotaCheck%20Pro%20no%20portf%C3%B3lio%20da%20N%C3%A9ctar.IA%20e%20quero%20conhecer%20para%20a%20minha%20locadora." target="_blank"
+             class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-xs text-center transition">
+            Quero Conhecer o FrotaCheck Pro
+          </a>
+        </div>
+      </article>
+
+      <!-- 4. MISSÃO 15 MINUTOS -->
       <article data-category="produtividade" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 transition">
         <div class="space-y-4">
           <div class="flex items-start justify-between gap-2">
@@ -264,8 +333,8 @@
         </div>
       </article>
 
-      <!-- 4. SOLUÇÕES POR NICHO -->
-      <article data-category="servicos" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 transition">
+      <!-- 5. SOLUÇÕES POR NICHO (CLIMACHECK, ORÇAFÁCIL, PETSTATUS) -->
+      <article data-category="servicos" class="solution-card bg-[#14151F] border border-zinc-800 hover:border-amber-500/50 rounded-3xl p-5 flex flex-col justify-between space-y-5 transition md:col-span-2">
         <div class="space-y-4">
           <div class="flex items-start justify-between gap-2">
             <div class="flex items-center gap-3">
@@ -286,7 +355,7 @@
             Desenvolvemos ferramentas rápidas no WhatsApp adaptadas para o seu ramo de atuação, eliminando orçamentos no papel e aumentando o retorno de clientes:
           </p>
 
-          <ul class="space-y-1.5 text-xs text-zinc-400">
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-zinc-400">
             <li>❄️ <strong class="text-zinc-200">ClimaCheck:</strong> Laudo fotográfico e lembrete de limpeza (Ar-condicionado)</li>
             <li>📐 <strong class="text-zinc-200">OrçaFácil:</strong> Proposta visual instantânea (Vidraçarias e Marcenarias)</li>
             <li>🐾 <strong class="text-zinc-200">PetStatus:</strong> Cartão check-in/out com foto no Zap (Banho & Tosa)</li>
@@ -342,7 +411,7 @@
         <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 flex items-center justify-between gap-3">
           <div>
             <span class="block text-xs font-extrabold text-white">🏆 Kit Marca Completo</span>
-            <span class="text-[11px] text-zinc-400">Logo + Avatar + Capa + 3 artes prontas + Arquivos alta resolução</span>
+            <span class="text-[11px] text-zinc-400">Logo + Avatar + Capa WhatsApp/Facebook + 3 artes de divulgação + Arquivos em alta resolução</span>
           </div>
           <div class="text-right shrink-0">
             <span class="block text-sm font-black text-amber-400">+ R$ 350</span>
